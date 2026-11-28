@@ -6,7 +6,7 @@ With Me is a friendly companion app for a short daily wellbeing check-in. An ani
 
 It is built for HR Vision Consulting as the Florida International University Computer Science capstone (CIS 4951, Fall 2026).
 
-Website for people using the app (Privacy Policy, Terms of Use, Delete your account): https://quangho138.github.io/With-Me/ (built from `docs/` on `develop` by GitHub Pages).
+Website for people using the app (Privacy Policy, Terms of Use, Delete your account): https://quangho138.github.io/With-Me/ (built from `docs/` on `main` by GitHub Pages).
 
 ## What With Me is, and is not
 
@@ -128,9 +128,9 @@ flutter test
 
 ## Working on it
 
-- `main` keeps the original app from the previous team, unchanged, for reference.
-- `develop` is the live app. All work goes there through pull requests.
-- Start every branch from the latest `develop`, keep it to one task, merge it, then delete it.
+- `main` is the live app. All work goes there through pull requests.
+- The previous team's app is kept under the tag `previous-team-app`.
+- Start every branch from the latest `main`, keep it to one task, merge it, then delete it.
 - Before changing a check-in question, a scale, or a screen's save call, tell the backend owner.
 
 ## Team

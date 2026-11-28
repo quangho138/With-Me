@@ -1,6 +1,6 @@
 # Reviewing changes
 
-Every change goes through a pull request into `develop`. GitHub runs the
+Every change goes through a pull request into `main`. GitHub runs the
 checks in `.github/workflows/checks.yml` (analyze, tests, size report) and
 shows a green or red mark. Red means do not merge.
 
@@ -13,7 +13,7 @@ asks whether the change is the right one and an efficient one.
   VS Code). The checks fail if a file is not formatted, so a PR only shows
   real changes, never re-spacing.
 - Run `flutter test`.
-- Start from the latest develop: `git checkout develop`, `git pull --ff-only`,
+- Start from the latest main: `git checkout main`, `git pull --ff-only`,
   then make your branch.
 - New sound or video? Shrink it first with `tool/compress_media.sh` (in
   `with_me/`, needs ffmpeg). Never add WAV files or videos with sound tracks.

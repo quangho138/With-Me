@@ -22,7 +22,7 @@ Without `key.properties`, release builds still work but are signed with the debu
 
 ## Every release
 
-1. Start from the latest `develop` (or `main` for a public release), with a clean `git status`.
+1. Start from the latest `main`, with a clean `git status`.
 2. Raise the version in `with_me/pubspec.yaml`:
 
    ```

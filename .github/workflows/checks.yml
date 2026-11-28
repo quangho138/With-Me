@@ -1,12 +1,12 @@
-# Runs on every pull request into develop (and every push to develop).
+# Runs on every pull request into main (and every push to main).
 # A red mark on the PR means: do not merge yet.
 name: Checks
 
 on:
   pull_request:
-    branches: [develop]
+    branches: [main]
   push:
-    branches: [develop]
+    branches: [main]
 
 jobs:
   flutter:
